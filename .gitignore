@@ -1,0 +1,25 @@
+# Java / Build
+*.class
+*.log
+*.tmp
+
+# Gradle
+.gradle/
+build/
+
+# Liquibase
+liquibase.log
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Opcional: arquivos locais/de ambiente
+.env
+*.local
